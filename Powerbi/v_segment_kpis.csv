@@ -1,0 +1,5 @@
+segment,customers,churn_rate,avg_monthly_charges,avg_tenure,avg_tickets,avg_late_payments,annualised_revenue_lost
+At-risk: high friction,2778,0.5504,1169.0,12.6,1.15,0.58,21862092.0
+High-value premium,2234,0.1974,1174.0,17.4,1.19,0.62,6490164.0
+Light-usage / price-sensitive,2750,0.4193,742.0,15.5,1.08,0.6,10634172.0
+Loyal long-tenure,2238,0.1354,744.0,19.2,1.03,0.57,2845524.0

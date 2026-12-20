@@ -1,0 +1,15 @@
+dim,value,n,churn_rate,arpu
+contract,Month-to-month,5528,0.4852,956.0
+contract,One year,2487,0.2115,957.0
+contract,Two year,1985,0.1098,960.0
+internet_service,,1747,0.2398,686.0
+internet_service,DSL,4001,0.2722,882.0
+internet_service,Fiber,4252,0.4511,1140.0
+payment_method,Card,2488,0.3654,958.0
+payment_method,Cash/Wallet,2075,0.3923,952.0
+payment_method,Net banking,2001,0.3888,970.0
+payment_method,UPI/Autopay,3436,0.2692,953.0
+region,East,1576,0.3274,955.0
+region,North,2941,0.3458,955.0
+region,South,2456,0.3428,967.0
+region,West,3027,0.3472,954.0
