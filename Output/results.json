@@ -1,0 +1,72 @@
+{
+  "single_feature_auc": {
+    "retention_queue_flag": 0.915,
+    "tenure_months": 0.903,
+    "monthly_charges": 0.59,
+    "support_tickets_90d": 0.59,
+    "late_payments_12m": 0.553,
+    "avg_monthly_gb": 0.543,
+    "age": 0.542,
+    "num_services": 0.522
+  },
+  "dropped_for_leakage": [
+    "tenure_months",
+    "retention_queue_flag"
+  ],
+  "leakage_note": "retention_queue_flag is recorded when a customer calls to cancel (post-outcome) -> removed. tenure_months is measured at the churn date for churners (truncated by the outcome itself) -> removed; in production, rebuild tenure as of the scoring date.",
+  "base_churn_rate_test": 0.3426666666666667,
+  "models": {
+    "logistic": {
+      "auc": 0.7874952644414802,
+      "pr_auc": 0.6320160300993716,
+      "brier": 0.17464364453023237,
+      "top_decile_lift": 2.1789883268482493
+    },
+    "gbm_uncalibrated": {
+      "auc": 0.7705173005737919,
+      "pr_auc": 0.6108795423645172,
+      "brier": 0.18043266366554522,
+      "top_decile_lift": 2.0525291828793777
+    },
+    "gbm_calibrated": {
+      "auc": 0.7737552387116124,
+      "pr_auc": 0.6175312613679254,
+      "brier": 0.18044198291793082,
+      "top_decile_lift": 2.071984435797665
+    }
+  },
+  "selected_model": "logistic",
+  "assumptions": {
+    "offer_cost_rs": 600,
+    "save_rate": 0.25,
+    "revenue_horizon_months": 12
+  },
+  "best_target_pct": 63,
+  "at_best": {
+    "customers_targeted": 6300.0,
+    "churners_reached": 3090.0,
+    "revenue_saved": 9584480.0,
+    "offer_cost": 3780000.0,
+    "net_value": 5804480.0,
+    "roi": 1.5355767195767196
+  },
+  "at_top10pct": {
+    "revenue_saved": 2609030.0,
+    "offer_cost": 600000.0,
+    "net_value": 2009030.0,
+    "roi": 3.3483833333333335
+  },
+  "drift": {
+    "score_psi": 0.020331739532862766,
+    "monthly_charges": 0.18267256674779278,
+    "avg_monthly_gb": 0.008654831101085206,
+    "support_tickets_90d": 0.000680295665188726,
+    "late_payments_12m": 0.0005679072879763227,
+    "age": 0.005399264842616593,
+    "fiber_share_ref_vs_mon": [
+      0.49666160849772384,
+      0.5886951292844257
+    ],
+    "rule": "PSI <0.10 stable, 0.10-0.25 investigate, >0.25 retrain"
+  }
+}
